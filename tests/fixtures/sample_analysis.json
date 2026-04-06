@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "analyzed_at": "2026-04-04T12:00:00+00:00",
+    "model": "anthropic/claude-opus-4-5",
+    "input_type": "initial",
+    "provider": "openrouter"
+  },
+  "scores": {
+    "current_total": 62,
+    "projected_total": 85,
+    "breakdown": {
+      "headline": {
+        "score": 12,
+        "max_score": 20,
+        "label": "Headline"
+      },
+      "about": {
+        "score": 8,
+        "max_score": 20,
+        "label": "About"
+      },
+      "skills": {
+        "score": 14,
+        "max_score": 20,
+        "label": "Skills"
+      },
+      "experience": {
+        "score": 18,
+        "max_score": 25,
+        "label": "Experience"
+      },
+      "location": {
+        "score": 5,
+        "max_score": 8,
+        "label": "Location"
+      },
+      "engagement": {
+        "score": 5,
+        "max_score": 7,
+        "label": "Engagement"
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "headline",
+      "title": "Headline",
+      "strengths": [
+        "Includes primary technologies Python and React"
+      ],
+      "weaknesses": [
+        "Missing seniority keyword 'Senior'",
+        "No value proposition"
+      ],
+      "actions": [
+        {
+          "id": "action_1",
+          "title": "Add seniority and value prop to headline",
+          "description": "Include 'Senior' and a brief value proposition in your headline.",
+          "exact_text": "Senior Full Stack Engineer | Python & React | Building high-scale web products",
+          "priority": "HIGH",
+          "estimated_time": "2 min",
+          "points_gain": 8,
+          "impact": "LinkedIn search ranks profiles higher when seniority keywords match the recruiter query."
+        }
+      ],
+      "algorithmic_reason": "The headline is the most-indexed field in LinkedIn search. It carries the highest keyword weight."
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "strengths": [
+        "Has an About section"
+      ],
+      "weaknesses": [
+        "Too short (< 300 chars)",
+        "Generic description"
+      ],
+      "actions": [
+        {
+          "id": "action_2",
+          "title": "Expand About with quantified achievements",
+          "description": "Write at least 300 characters with measurable results and target role keywords.",
+          "exact_text": "",
+          "priority": "HIGH",
+          "estimated_time": "15 min",
+          "points_gain": 6,
+          "impact": "Longer About sections with relevant keywords improve discoverability significantly."
+        }
+      ],
+      "algorithmic_reason": "About section is fully indexed. LinkedIn boosts profiles with keyword-rich, substantial About sections."
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "strengths": [
+        "Has core stack skills"
+      ],
+      "weaknesses": [
+        "Missing high-demand skills: Kubernetes, Kafka, Terraform"
+      ],
+      "actions": [
+        {
+          "id": "action_3",
+          "title": "Add missing high-demand skills",
+          "description": "Add Kubernetes, Kafka, TypeScript and Terraform to your skills section.",
+          "exact_text": "",
+          "priority": "MEDIUM",
+          "estimated_time": "5 min",
+          "points_gain": 5,
+          "impact": "Recruiters filter by skills. Missing high-demand skills means you won't appear in those searches."
+        }
+      ],
+      "algorithmic_reason": "Skills are used as filters in recruiter search. Each skill is a separate indexed token."
+    }
+  ],
+  "top3_actions": [
+    {
+      "rank": 1,
+      "action_id": "action_1",
+      "section_id": "headline",
+      "impact": "Headline has the highest search weight — fixing it immediately improves search rank."
+    },
+    {
+      "rank": 2,
+      "action_id": "action_2",
+      "section_id": "about",
+      "impact": "About section expansion adds keyword density and signals profile completeness."
+    },
+    {
+      "rank": 3,
+      "action_id": "action_3",
+      "section_id": "skills",
+      "impact": "Adding missing skills unlocks recruiter filter matches."
+    }
+  ],
+  "boolean_simulation": [
+    {
+      "query": "\"Python\" AND \"Senior\" AND \"Full Stack\"",
+      "found": false,
+      "reason": "Headline does not contain 'Senior' — won't match this boolean query."
+    },
+    {
+      "query": "\"React\" AND \"FastAPI\" AND \"Docker\"",
+      "found": true,
+      "reason": "All three keywords present in headline and skills."
+    }
+  ],
+  "market_keywords": {
+    "present_in_profile": [
+      "Python",
+      "React",
+      "Docker",
+      "PostgreSQL",
+      "Node.js"
+    ],
+    "missing_high_value": [
+      "Kubernetes",
+      "Kafka",
+      "TypeScript",
+      "Terraform",
+      "AWS"
+    ],
+    "recommended_additions": [
+      "FastAPI",
+      "Redis",
+      "CI/CD",
+      "System Design"
+    ]
+  }
+}

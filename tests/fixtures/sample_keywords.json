@@ -1,0 +1,55 @@
+{
+  "focus": "Full Stack",
+  "target_role": "Senior Software Engineer",
+  "market_keywords": {
+    "high_demand": [
+      "Python",
+      "React",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "PostgreSQL",
+      "REST APIs",
+      "CI/CD",
+      "FastAPI",
+      "TypeScript",
+      "Redis",
+      "Kafka",
+      "GraphQL",
+      "Terraform",
+      "Linux"
+    ],
+    "title_variations": [
+      "Senior Software Engineer",
+      "Senior Full Stack Developer",
+      "Full Stack Engineer"
+    ],
+    "certifications": [
+      "AWS Certified Developer",
+      "Google Cloud Professional",
+      "CKA"
+    ],
+    "boolean_searches_common": [
+      "\"Python\" AND \"Senior\" AND \"Full Stack\"",
+      "\"React\" AND \"FastAPI\" AND \"Docker\"",
+      "\"Software Engineer\" AND \"AWS\"",
+      "\"Full Stack\" AND \"PostgreSQL\" AND \"Docker\"",
+      "\"Python\" AND \"React\" AND \"REST API\""
+    ],
+    "trending": [
+      "GenAI",
+      "LLM integration",
+      "Platform Engineering",
+      "WebAssembly"
+    ]
+  },
+  "competitor_analysis": {
+    "avg_skills_count": 28,
+    "avg_about_length": 1400,
+    "top_certifications": [
+      "AWS Certified Developer",
+      "CKA",
+      "Google Cloud"
+    ]
+  }
+}
