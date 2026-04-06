@@ -1,0 +1,10 @@
+output/
+!output/.gitkeep
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+node_modules/
+dist/
+.vscode/
